@@ -1,137 +1,198 @@
 {
-  "date": "2026-11-30",
-  "total_new_jobs": 13,
-  "total_stores": 11,
+  "date": "2026-12-01",
+  "total_new_jobs": 19,
+  "total_stores": 16,
   "stores": {
-    "alloa-scotland": {
+    "bangor-northern-ireland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16531",
-          "title": "Lead Optometrist",
-          "url": "https://join.specsavers.com/uk/job/lead-optometrist-in-alloa-scotland-jid-16531",
+          "id": "16552",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-bangor-northern-ireland-jid-16552",
           "email_type": "standard"
         }
       ]
     },
-    "barnsley-north-east": {
+    "bathgate-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16564",
+          "title": "Home Visits Hearing Aid Dispenser/Audiologist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-hearing-aid-dispenser-audiologist-in-bathgate-scotland-jid-16564",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "birmingham-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16574",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-birmingham-west-midlands-jid-16574",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bolton-north-west": {
       "job_count": 2,
       "jobs": [
         {
-          "id": "16546",
-          "title": "Trainee Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-barnsley-north-east-jid-16546",
-          "email_type": "trainee"
+          "id": "16582",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-bolton-north-west-jid-16582",
+          "email_type": "standard"
         },
         {
-          "id": "16545",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-barnsley-north-east-jid-16545",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "blanchardstown-ireland": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16530",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-blanchardstown-ireland-jid-16530",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "coalville-east-midlands": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16547",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-coalville-east-midlands-jid-16547",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "colne-north-west": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16538",
+          "id": "16558",
           "title": "Trainee Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-colne-north-west-jid-16538",
+          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-bolton-north-west-jid-16558",
           "email_type": "trainee"
         }
       ]
     },
-    "huddersfield-north-east": {
-      "job_count": 1,
+    "bradford-west-yorkshire": {
+      "job_count": 3,
       "jobs": [
         {
-          "id": "16540",
+          "id": "16581",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-huddersfield-north-east-jid-16540",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "newton-mearns-scotland": {
-      "job_count": 2,
-      "jobs": [
-        {
-          "id": "16500",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-newton-mearns-scotland-jid-16500",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-bradford-west-yorkshire-jid-16581",
           "email_type": "standard"
         },
         {
-          "id": "16499",
-          "title": "Part Time Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/part-time-optical-assistant-in-newton-mearns-scotland-jid-16499",
+          "id": "16561",
+          "title": "Supervisor",
+          "url": "https://join.specsavers.com/uk/job/supervisor-in-bradford-west-yorkshire-jid-16561",
+          "email_type": "standard"
+        },
+        {
+          "id": "16554",
+          "title": "Retail Manager",
+          "url": "https://join.specsavers.com/uk/job/retail-manager-in-bradford-west-yorkshire-jid-16554",
           "email_type": "standard"
         }
       ]
     },
-    "perth-scotland": {
+    "chester-north-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16541",
+          "id": "16560",
           "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-perth-scotland-jid-16541",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-chester-north-west-jid-16560",
           "email_type": "standard"
         }
       ]
     },
-    "south-yorkshire-south-yorkshire": {
+    "cobham-south-east": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16533",
-          "title": "Trainee Audiology Practitioner",
-          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-south-yorkshire-south-yorkshire-jid-16533",
+          "id": "16566",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-cobham-south-east-jid-16566",
           "email_type": "standard"
         }
       ]
     },
-    "swords-ireland": {
+    "croydon-greater-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16532",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-swords-ireland-jid-16532",
+          "id": "16571",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-croydon-greater-london-jid-16571",
           "email_type": "standard"
         }
       ]
     },
-    "wembley-greater-london": {
+    "cumbernauld-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16536",
-          "title": "Experienced Optical Assistant/ Supervisor",
-          "url": "https://join.specsavers.com/uk/job/experienced-optical-assistant-supervisor-in-wembley-greater-london-jid-16536",
+          "id": "16562",
+          "title": "Home Visits Hearing Aid Dispenser/Audiologist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-hearing-aid-dispenser-audiologist-in-cumbernauld-scotland-jid-16562",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "dunfermline-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16559",
+          "title": "Home Visits Hearing Aid Dispenser/Audiologist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-hearing-aid-dispenser-audiologist-in-dunfermline-scotland-jid-16559",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "greater-manchester-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16565",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-greater-manchester-north-west-jid-16565",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "guildford-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16570",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-guildford-south-east-jid-16570",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "leatherhead-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16568",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-leatherhead-south-east-jid-16568",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "linlithgow-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16563",
+          "title": "Home Visits Hearing Aid Dispenser/Audiologist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-hearing-aid-dispenser-audiologist-in-linlithgow-scotland-jid-16563",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "rushden-east-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16577",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-rushden-east-midlands-jid-16577",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "woking-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16569",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-woking-south-east-jid-16569",
           "email_type": "standard"
         }
       ]
