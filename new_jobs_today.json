@@ -1,125 +1,59 @@
 {
-  "date": "2026-12-02",
-  "total_new_jobs": 11,
-  "total_stores": 11,
+  "date": "2026-12-03",
+  "total_new_jobs": 5,
+  "total_stores": 5,
   "stores": {
-    "chatham-south-east": {
+    "fakenham-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16610",
-          "title": "Audiologist/Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-chatham-south-east-jid-16610",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "crouch-end-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16598",
-          "title": "Supervisor",
-          "url": "https://join.specsavers.com/uk/job/supervisor-in-crouch-end-greater-london-jid-16598",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "kendal-north-west": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16595",
+          "id": "16626",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-kendal-north-west-jid-16595",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-fakenham-east-england-jid-16626",
           "email_type": "standard"
         }
       ]
     },
-    "leeds-north-east": {
+    "ringwood-south": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16600",
+          "id": "16621",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-leeds-north-east-jid-16600",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-ringwood-south-jid-16621",
           "email_type": "standard"
         }
       ]
     },
-    "lymington-south": {
+    "street-south-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16597",
+          "id": "16615",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-lymington-south-jid-16597",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-street-south-west-jid-16615",
           "email_type": "standard"
         }
       ]
     },
-    "maidenhead-south": {
+    "tewkesbury-west-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16590",
-          "title": "Optical Lab Technician Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-lab-technician-assistant-in-maidenhead-south-jid-16590",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "middlesbrough-north-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16609",
-          "title": "Assistant Store Manager",
-          "url": "https://join.specsavers.com/uk/job/assistant-store-manager-in-middlesbrough-north-east-jid-16609",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "putney-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16594",
+          "id": "16624",
           "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-putney-greater-london-jid-16594",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-tewkesbury-west-midlands-jid-16624",
           "email_type": "standard"
         }
       ]
     },
-    "southampton-south": {
+    "tring-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16592",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-southampton-south-jid-16592",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "west-thurrock-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16612",
-          "title": "Admin Assistant",
-          "url": "https://join.specsavers.com/uk/job/admin-assistant-in-west-thurrock-east-england-jid-16612",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "wigston-east-midlands": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16599",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-wigston-east-midlands-jid-16599",
+          "id": "16627",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-tring-east-england-jid-16627",
           "email_type": "standard"
         }
       ]
