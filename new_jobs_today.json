@@ -1,318 +1,425 @@
 {
-  "date": "2026-12-04",
-  "total_new_jobs": 29,
-  "total_stores": 28,
+  "date": "2026-12-07",
+  "total_new_jobs": 41,
+  "total_stores": 35,
   "stores": {
-    "ashford-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16653",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-ashford-south-east-jid-16653",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "berwick-upon-tweed-north-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16645",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-berwick-upon-tweed-north-east-jid-16645",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "billericay-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16635",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-billericay-east-england-jid-16635",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "bodmin-south-west": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16642",
-          "title": "Retail Operations Manager",
-          "url": "https://join.specsavers.com/uk/job/retail-operations-manager-in-bodmin-south-west-jid-16642",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "bristol-west-south": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16664",
-          "title": "Administrator",
-          "url": "https://join.specsavers.com/uk/job/administrator-in-bristol-west-south-jid-16664",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "canterbury-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16646",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-canterbury-south-east-jid-16646",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "chelmsford-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16633",
-          "title": "Contact Lens Optician",
-          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-chelmsford-east-england-jid-16633",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "chesterfield-east-midlands": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16641",
-          "title": "Trainee Audiology Practitioner",
-          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-chesterfield-east-midlands-jid-16641",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "colchester-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16659",
-          "title": "Contact Lens Optician",
-          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-colchester-east-england-jid-16659",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "deal-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16647",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-deal-south-east-jid-16647",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "dumfries-scotland": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16666",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-dumfries-scotland-jid-16666",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "fleet-south": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16632",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-fleet-south-jid-16632",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "folkstone-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16648",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-folkstone-south-east-jid-16648",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "gravesend-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16650",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-gravesend-south-east-jid-16650",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "hyde-north-west": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16656",
-          "title": "Audiologist/Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-hyde-north-west-jid-16656",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "ipswich-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16662",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-ipswich-east-england-jid-16662",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "kings-lynn-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16660",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-kings-lynn-east-england-jid-16660",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "maidenhead-south": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16667",
-          "title": "Trainee Lab Technician",
-          "url": "https://join.specsavers.com/uk/job/trainee-lab-technician-in-maidenhead-south-jid-16667",
-          "email_type": "trainee"
-        }
-      ]
-    },
-    "maidstone-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16651",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-maidstone-south-east-jid-16651",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "margate-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16649",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-margate-south-east-jid-16649",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "milngavie-scotland": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16657",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-milngavie-scotland-jid-16657",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "new-romney-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16654",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-new-romney-south-east-jid-16654",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "newport-pagnell-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16636",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-newport-pagnell-east-england-jid-16636",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "peterborough-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16643",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-peterborough-east-england-jid-16643",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "sevenoaks-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16652",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-sevenoaks-south-east-jid-16652",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "tonbridge-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16655",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-tonbridge-south-east-jid-16655",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "victoria-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16630",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-victoria-greater-london-jid-16630",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "windsor-south": {
+    "banbury-south": {
       "job_count": 2,
       "jobs": [
         {
-          "id": "16639",
-          "title": "Supervisor",
-          "url": "https://join.specsavers.com/uk/job/supervisor-in-windsor-south-jid-16639",
+          "id": "16705",
+          "title": "Dispensing Optician Assistant Manager",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-assistant-manager-in-banbury-south-jid-16705",
           "email_type": "standard"
         },
         {
-          "id": "16637",
+          "id": "16703",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-banbury-south-jid-16703",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bath-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16683",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-bath-south-west-jid-16683",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bletchley-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16702",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-bletchley-east-england-jid-16702",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bristol-south-west": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16676",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-bristol-south-west-jid-16676",
+          "email_type": "standard"
+        },
+        {
+          "id": "16712",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-windsor-south-jid-16637",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-bristol-south-west-jid-16712",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bromley-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16708",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-bromley-greater-london-jid-16708",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "christchurch-south-west": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16714",
+          "title": "Trainee Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-christchurch-south-west-jid-16714",
+          "email_type": "trainee"
+        },
+        {
+          "id": "16713",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-christchurch-south-west-jid-16713",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "cirencester-south": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16674",
+          "title": "Dispensing Optician Manager",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-manager-in-cirencester-south-jid-16674",
+          "email_type": "standard"
+        },
+        {
+          "id": "16675",
+          "title": "Store Manager",
+          "url": "https://join.specsavers.com/uk/job/store-manager-in-cirencester-south-jid-16675",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "cirencester-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16678",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-cirencester-south-west-jid-16678",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "clacton-on-sea-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16687",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-clacton-on-sea-south-east-jid-16687",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "cowley-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16700",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-cowley-south-jid-16700",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "diss-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16688",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-diss-east-of-england-jid-16688",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "elgin-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16699",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-elgin-scotland-jid-16699",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "forfar-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16698",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-forfar-scotland-jid-16698",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "gloucester-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16677",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-gloucester-south-west-jid-16677",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "great-yarmouth-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16691",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-great-yarmouth-east-of-england-jid-16691",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "halesworth-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16694",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-halesworth-east-of-england-jid-16694",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hereford-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16680",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-hereford-west-midlands-jid-16680",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hexham-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16697",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-hexham-north-east-jid-16697",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "high-wycombe-south": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16707",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-high-wycombe-south-jid-16707",
+          "email_type": "standard"
+        },
+        {
+          "id": "16710",
+          "title": "Contact Lens Optician",
+          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-high-wycombe-south-jid-16710",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hoddesdon-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16706",
+          "title": "Dispensing Optician Assistant Manager",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-assistant-manager-in-hoddesdon-east-england-jid-16706",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hull-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16715",
+          "title": "Assistant Retail Store Manager",
+          "url": "https://join.specsavers.com/uk/job/assistant-retail-store-manager-in-hull-north-east-jid-16715",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "ipswich-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16695",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-ipswich-east-of-england-jid-16695",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "killingworth-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16673",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-killingworth-north-east-jid-16673",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "lowesoft-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16692",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-lowesoft-east-of-england-jid-16692",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "marlborough-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16685",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-marlborough-south-west-jid-16685",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "monmouth-wales": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16681",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-monmouth-wales-jid-16681",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "north-walsham-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16690",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-north-walsham-east-of-england-jid-16690",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "norwich-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16689",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-norwich-east-of-england-jid-16689",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "omagh-northern-ireland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16711",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-omagh-northern-ireland-jid-16711",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "oxford-south": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16704",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-oxford-south-jid-16704",
+          "email_type": "standard"
+        },
+        {
+          "id": "16701",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-oxford-south-jid-16701",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "slough-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16709",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-slough-south-jid-16709",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "sudbury-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16693",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-sudbury-east-of-england-jid-16693",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "swindon-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16684",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-swindon-south-west-jid-16684",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "tetbury-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16679",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-tetbury-south-west-jid-16679",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "weston-super-mare-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16682",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-weston-super-mare-south-west-jid-16682",
           "email_type": "standard"
         }
       ]
