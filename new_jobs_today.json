@@ -1,15 +1,54 @@
 {
-  "date": "2026-12-08",
-  "total_new_jobs": 1,
-  "total_stores": 1,
+  "date": "2026-12-09",
+  "total_new_jobs": 5,
+  "total_stores": 4,
   "stores": {
-    "sheffield-north-east": {
+    "boston-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16724",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-sheffield-north-east-jid-16724",
+          "id": "16739",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-boston-east-midlands-jid-16739",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bradford-west-yorkshire": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16740",
+          "title": "Trainee Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-bradford-west-yorkshire-jid-16740",
+          "email_type": "trainee"
+        },
+        {
+          "id": "16735",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-bradford-west-yorkshire-jid-16735",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "lymington-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16736",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-lymington-south-jid-16736",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "malton-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16743",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-malton-north-east-jid-16743",
           "email_type": "standard"
         }
       ]
