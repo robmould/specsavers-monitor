@@ -1,54 +1,59 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "total_new_jobs": 5,
-  "total_stores": 4,
+  "total_stores": 5,
   "stores": {
-    "boston-east-midlands": {
+    "barkingside-greater-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16739",
+          "id": "16758",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-boston-east-midlands-jid-16739",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-barkingside-greater-london-jid-16758",
           "email_type": "standard"
         }
       ]
     },
-    "bradford-west-yorkshire": {
-      "job_count": 2,
+    "south-wirral-north-west": {
+      "job_count": 1,
       "jobs": [
         {
-          "id": "16740",
-          "title": "Trainee Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/trainee-optical-assistant-in-bradford-west-yorkshire-jid-16740",
-          "email_type": "trainee"
-        },
-        {
-          "id": "16735",
+          "id": "16762",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-bradford-west-yorkshire-jid-16735",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-south-wirral-north-west-jid-16762",
           "email_type": "standard"
         }
       ]
     },
-    "lymington-south": {
+    "southampton-south": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16736",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-lymington-south-jid-16736",
+          "id": "16763",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-southampton-south-jid-16763",
           "email_type": "standard"
         }
       ]
     },
-    "malton-north-east": {
+    "stratford-upon-avon-west-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16743",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-malton-north-east-jid-16743",
+          "id": "16759",
+          "title": "Trainee Audiology Practitioner",
+          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-stratford-upon-avon-west-midlands-jid-16759",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "whiteley-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16766",
+          "title": "Trainee Clinical Technician",
+          "url": "https://join.specsavers.com/uk/job/trainee-clinical-technician-in-whiteley-south-jid-16766",
           "email_type": "standard"
         }
       ]
