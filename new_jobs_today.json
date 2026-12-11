@@ -1,59 +1,170 @@
 {
-  "date": "2026-12-10",
-  "total_new_jobs": 5,
-  "total_stores": 5,
+  "date": "2026-12-11",
+  "total_new_jobs": 16,
+  "total_stores": 14,
   "stores": {
-    "barkingside-greater-london": {
+    "bishop-s-stortford-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16758",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-barkingside-greater-london-jid-16758",
+          "id": "16779",
+          "title": "Retail Assistant",
+          "url": "https://join.specsavers.com/uk/job/retail-assistant-in-bishop-s-stortford-east-england-jid-16779",
           "email_type": "standard"
         }
       ]
     },
-    "south-wirral-north-west": {
+    "bishopbriggs-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16762",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-south-wirral-north-west-jid-16762",
+          "id": "16775",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-bishopbriggs-scotland-jid-16775",
           "email_type": "standard"
         }
       ]
     },
-    "southampton-south": {
+    "burton-on-trent-west-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16763",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-southampton-south-jid-16763",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "stratford-upon-avon-west-midlands": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16759",
+          "id": "16785",
           "title": "Trainee Audiology Practitioner",
-          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-stratford-upon-avon-west-midlands-jid-16759",
+          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-burton-on-trent-west-midlands-jid-16785",
           "email_type": "standard"
         }
       ]
     },
-    "whiteley-south": {
+    "dumfries-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16766",
-          "title": "Trainee Clinical Technician",
-          "url": "https://join.specsavers.com/uk/job/trainee-clinical-technician-in-whiteley-south-jid-16766",
+          "id": "16770",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-dumfries-scotland-jid-16770",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "dundee-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16771",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-dundee-scotland-jid-16771",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "glasgow-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16802",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-glasgow-scotland-jid-16802",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "glenrothes-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16772",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-glenrothes-scotland-jid-16772",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hastings-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16773",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-hastings-south-east-jid-16773",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "ipswich-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16803",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-ipswich-east-england-jid-16803",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "lewisham-greater-london": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16799",
+          "title": "Assistant Store Manager",
+          "url": "https://join.specsavers.com/uk/job/assistant-store-manager-in-lewisham-greater-london-jid-16799",
+          "email_type": "standard"
+        },
+        {
+          "id": "16798",
+          "title": "Team Leader",
+          "url": "https://join.specsavers.com/uk/job/team-leader-in-lewisham-greater-london-jid-16798",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "milngavie-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16778",
+          "title": "Part Time Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/part-time-optical-assistant-in-milngavie-scotland-jid-16778",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "perth-scotland": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16776",
+          "title": "Dispensing Optician/Trainee CLO",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-trainee-clo-in-perth-scotland-jid-16776",
+          "email_type": "standard"
+        },
+        {
+          "id": "16769",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-perth-scotland-jid-16769",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "salisbury-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16780",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-salisbury-south-jid-16780",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "stockton-on-tees-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16790",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-stockton-on-tees-north-east-jid-16790",
           "email_type": "standard"
         }
       ]
