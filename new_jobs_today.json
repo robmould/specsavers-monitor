@@ -1,54 +1,176 @@
 {
-  "date": "2026-12-15",
-  "total_new_jobs": 5,
-  "total_stores": 4,
+  "date": "2026-12-16",
+  "total_new_jobs": 17,
+  "total_stores": 14,
   "stores": {
-    "crewe-north-west": {
-      "job_count": 1,
+    "acocks-green-west-midlands": {
+      "job_count": 3,
       "jobs": [
         {
-          "id": "16847",
-          "title": "Trainee Audiology Practitioner",
-          "url": "https://join.specsavers.com/uk/job/trainee-audiology-practitioner-in-crewe-north-west-jid-16847",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "daventry-east-midlands": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16850",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-daventry-east-midlands-jid-16850",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "ilford-greater-london": {
-      "job_count": 2,
-      "jobs": [
-        {
-          "id": "16855",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-ilford-greater-london-jid-16855",
+          "id": "16871",
+          "title": "Assistant Manager",
+          "url": "https://join.specsavers.com/uk/job/assistant-manager-in-acocks-green-west-midlands-jid-16871",
           "email_type": "standard"
         },
         {
-          "id": "16854",
+          "id": "16870",
           "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-ilford-greater-london-jid-16854",
+          "url": "https://join.specsavers.com/uk/job/store-manager-in-acocks-green-west-midlands-jid-16870",
+          "email_type": "standard"
+        },
+        {
+          "id": "16869",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-acocks-green-west-midlands-jid-16869",
           "email_type": "standard"
         }
       ]
     },
-    "sheffield-south-yorkshire": {
+    "beccles-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16856",
+          "id": "16864",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-beccles-east-england-jid-16864",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "colchester-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16872",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-sheffield-south-yorkshire-jid-16856",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-colchester-east-england-jid-16872",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "crouch-end-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16881",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-crouch-end-greater-london-jid-16881",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "east-dereham-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16866",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-east-dereham-east-england-jid-16866",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "great-yarmouth-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16865",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-great-yarmouth-east-england-jid-16865",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "london-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16878",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-london-greater-london-jid-16878",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "mill-hill-g-london-north": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16868",
+          "title": "Store Manager",
+          "url": "https://join.specsavers.com/uk/job/store-manager-in-mill-hill-g-london-north-jid-16868",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "norwich-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16863",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-norwich-east-england-jid-16863",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "nottingham-east-midlands": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "16885",
+          "title": "Administrator/Scheduler",
+          "url": "https://join.specsavers.com/uk/job/administrator-scheduler-in-nottingham-east-midlands-jid-16885",
+          "email_type": "standard"
+        },
+        {
+          "id": "16884",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-nottingham-east-midlands-jid-16884",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "poole-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16877",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-poole-south-west-jid-16877",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "preston-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16875",
+          "title": "In-Store Housekeeper",
+          "url": "https://join.specsavers.com/uk/job/in-store-housekeeper-in-preston-north-west-jid-16875",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "stevenage-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16874",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-stevenage-east-england-jid-16874",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "stroud-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16879",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-stroud-south-jid-16879",
           "email_type": "standard"
         }
       ]
