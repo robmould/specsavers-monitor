@@ -1,176 +1,268 @@
 {
-  "date": "2026-12-16",
-  "total_new_jobs": 17,
-  "total_stores": 14,
+  "date": "2026-12-17",
+  "total_new_jobs": 24,
+  "total_stores": 24,
   "stores": {
-    "acocks-green-west-midlands": {
-      "job_count": 3,
+    "ashby-de-la-zouch-east-midlands": {
+      "job_count": 1,
       "jobs": [
         {
-          "id": "16871",
-          "title": "Assistant Manager",
-          "url": "https://join.specsavers.com/uk/job/assistant-manager-in-acocks-green-west-midlands-jid-16871",
-          "email_type": "standard"
-        },
-        {
-          "id": "16870",
-          "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-acocks-green-west-midlands-jid-16870",
-          "email_type": "standard"
-        },
-        {
-          "id": "16869",
+          "id": "16897",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-acocks-green-west-midlands-jid-16869",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-ashby-de-la-zouch-east-midlands-jid-16897",
           "email_type": "standard"
         }
       ]
     },
-    "beccles-east-england": {
+    "barnet-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16864",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-beccles-east-england-jid-16864",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "colchester-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16872",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-colchester-east-england-jid-16872",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "crouch-end-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16881",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-crouch-end-greater-london-jid-16881",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "east-dereham-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16866",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-east-dereham-east-england-jid-16866",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "great-yarmouth-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16865",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-great-yarmouth-east-england-jid-16865",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "london-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16878",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-london-greater-london-jid-16878",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "mill-hill-g-london-north": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16868",
-          "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-mill-hill-g-london-north-jid-16868",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "norwich-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16863",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-norwich-east-england-jid-16863",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "nottingham-east-midlands": {
-      "job_count": 2,
-      "jobs": [
-        {
-          "id": "16885",
-          "title": "Administrator/Scheduler",
-          "url": "https://join.specsavers.com/uk/job/administrator-scheduler-in-nottingham-east-midlands-jid-16885",
-          "email_type": "standard"
-        },
-        {
-          "id": "16884",
+          "id": "16913",
           "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-nottingham-east-midlands-jid-16884",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-barnet-london-jid-16913",
           "email_type": "standard"
         }
       ]
     },
-    "poole-south-west": {
+    "brixton-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16877",
+          "id": "16904",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-brixton-london-jid-16904",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "ealing-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16907",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-ealing-london-jid-16907",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "east-finchley-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16918",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-east-finchley-london-jid-16918",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "edgware-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16914",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-edgware-london-jid-16914",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "enfield-town-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16912",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-enfield-town-london-jid-16912",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "fulham-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16919",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-fulham-london-jid-16919",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "harrow-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16900",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-harrow-london-jid-16900",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hounslow-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16905",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-hounslow-london-jid-16905",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "islington-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16917",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-islington-london-jid-16917",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "kingston-upon-thames-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16902",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-kingston-upon-thames-london-jid-16902",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "lancing-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16898",
+          "title": "Domiciliary Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/domiciliary-optical-assistant-in-lancing-south-east-jid-16898",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "loughton-east-of-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16916",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-loughton-east-of-england-jid-16916",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "peckham-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16892",
           "title": "Audiologist/Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-poole-south-west-jid-16877",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-peckham-greater-london-jid-16892",
           "email_type": "standard"
         }
       ]
     },
-    "preston-north-west": {
+    "ruislip-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16875",
-          "title": "In-Store Housekeeper",
-          "url": "https://join.specsavers.com/uk/job/in-store-housekeeper-in-preston-north-west-jid-16875",
+          "id": "16901",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-ruislip-london-jid-16901",
           "email_type": "standard"
         }
       ]
     },
-    "stevenage-east-england": {
+    "staines-upon-thames-south-east": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16874",
+          "id": "16908",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-staines-upon-thames-south-east-jid-16908",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "stratford-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16910",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-stratford-london-jid-16910",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "stroud-west-south": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16894",
           "title": "Audiologist/Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-stevenage-east-england-jid-16874",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-stroud-west-south-jid-16894",
           "email_type": "standard"
         }
       ]
     },
-    "stroud-south": {
+    "sydenham-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16879",
-          "title": "Audiologist/Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-stroud-south-jid-16879",
+          "id": "16903",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-sydenham-london-jid-16903",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "uxbridge-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16906",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-uxbridge-london-jid-16906",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "wallington-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16922",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-wallington-greater-london-jid-16922",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "walthamstow-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16911",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-walthamstow-london-jid-16911",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "wembley-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16915",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-wembley-london-jid-16915",
           "email_type": "standard"
         }
       ]
