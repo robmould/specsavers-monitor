@@ -1,37 +1,92 @@
 {
-  "date": "2026-12-18",
-  "total_new_jobs": 8,
-  "total_stores": 7,
+  "date": "2026-12-21",
+  "total_new_jobs": 15,
+  "total_stores": 15,
   "stores": {
-    "bristol-west-south": {
+    "basingstoke-south": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16932",
-          "title": "Administrator",
-          "url": "https://join.specsavers.com/uk/job/administrator-in-bristol-west-south-jid-16932",
+          "id": "16950",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-basingstoke-south-jid-16950",
           "email_type": "standard"
         }
       ]
     },
-    "cobham-south-east": {
+    "coatbridge-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16929",
-          "title": "Part Time Home Visits Administrator",
-          "url": "https://join.specsavers.com/uk/job/part-time-home-visits-administrator-in-cobham-south-east-jid-16929",
+          "id": "16955",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-coatbridge-scotland-jid-16955",
           "email_type": "standard"
         }
       ]
     },
-    "farnham-south": {
+    "dalkeith-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16931",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-farnham-south-jid-16931",
+          "id": "16956",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-dalkeith-scotland-jid-16956",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "dumbarton-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16959",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-dumbarton-scotland-jid-16959",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "durham-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16948",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-durham-north-east-jid-16948",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "edinburgh-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16958",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-edinburgh-scotland-jid-16958",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "elgin-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16957",
+          "title": "Newly Qualified Optometrist",
+          "url": "https://join.specsavers.com/uk/job/newly-qualified-optometrist-in-elgin-scotland-jid-16957",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "gateshead-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16949",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-gateshead-north-east-jid-16949",
           "email_type": "standard"
         }
       ]
@@ -40,48 +95,75 @@
       "job_count": 1,
       "jobs": [
         {
-          "id": "16937",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-glasgow-scotland-jid-16937",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "sidcup-greater-london": {
-      "job_count": 2,
-      "jobs": [
-        {
-          "id": "16936",
-          "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-sidcup-greater-london-jid-16936",
-          "email_type": "standard"
-        },
-        {
-          "id": "16935",
+          "id": "16947",
           "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-sidcup-greater-london-jid-16935",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-glasgow-scotland-jid-16947",
           "email_type": "standard"
         }
       ]
     },
-    "warrington-north-west": {
+    "glenrothes-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16934",
-          "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-warrington-north-west-jid-16934",
+          "id": "16952",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-glenrothes-scotland-jid-16952",
           "email_type": "standard"
         }
       ]
     },
-    "wednesbury-west-midlands": {
+    "honiton-south-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16930",
-          "title": "Scheduler",
-          "url": "https://join.specsavers.com/uk/job/scheduler-in-wednesbury-west-midlands-jid-16930",
+          "id": "16951",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-honiton-south-west-jid-16951",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "kirkintilloch-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16954",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-kirkintilloch-scotland-jid-16954",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "manchester-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16944",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-manchester-north-west-jid-16944",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "paisley-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16942",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-paisley-scotland-jid-16942",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "weymouth-south-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16943",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-weymouth-south-west-jid-16943",
           "email_type": "standard"
         }
       ]
