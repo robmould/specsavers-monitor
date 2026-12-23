@@ -1,48 +1,192 @@
 {
-  "date": "2026-12-22",
-  "total_new_jobs": 4,
-  "total_stores": 4,
+  "date": "2026-12-23",
+  "total_new_jobs": 18,
+  "total_stores": 16,
   "stores": {
-    "congleton-north-west": {
+    "alton-south": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16975",
+          "id": "16996",
           "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-congleton-north-west-jid-16975",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-alton-south-jid-16996",
           "email_type": "standard"
         }
       ]
     },
-    "coventry-west-midlands": {
+    "banstead-south-east": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16968",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-coventry-west-midlands-jid-16968",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "hexham-north-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16966",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-hexham-north-east-jid-16966",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "lowestoft-east-england": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16976",
+          "id": "16991",
           "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-lowestoft-east-england-jid-16976",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-banstead-south-east-jid-16991",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "bognor-regis-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16995",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-bognor-regis-south-east-jid-16995",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "chatham-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16983",
+          "title": "Part-Time Scheduler/Administrator",
+          "url": "https://join.specsavers.com/uk/job/part-time-scheduler-administrator-in-chatham-south-east-jid-16983",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "cranleigh-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16997",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-cranleigh-south-east-jid-16997",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "dartford-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16994",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-dartford-south-east-jid-16994",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "dorking-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16999",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-dorking-south-east-jid-16999",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "farnborough-south": {
+      "job_count": 3,
+      "jobs": [
+        {
+          "id": "16989",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-farnborough-south-jid-16989",
+          "email_type": "standard"
+        },
+        {
+          "id": "16981",
+          "title": "Part-Time Optometrist",
+          "url": "https://join.specsavers.com/uk/job/part-time-optometrist-in-farnborough-south-jid-16981",
+          "email_type": "standard"
+        },
+        {
+          "id": "16980",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-farnborough-south-jid-16980",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "gravesend-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16990",
+          "title": "Contact Lens Optician",
+          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-gravesend-south-east-jid-16990",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "guildford-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16998",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-guildford-south-east-jid-16998",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hereford-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16985",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-hereford-west-midlands-jid-16985",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "herefordshire-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16986",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-herefordshire-west-midlands-jid-16986",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "leominster-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16987",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-leominster-west-midlands-jid-16987",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "monmouth-wales": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16988",
+          "title": "Home Visits Optometrist",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-monmouth-wales-jid-16988",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "oxted-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16993",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-oxted-south-east-jid-16993",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "sevenoaks-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "16992",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-sevenoaks-south-east-jid-16992",
           "email_type": "standard"
         }
       ]
