@@ -1,192 +1,158 @@
 {
-  "date": "2026-12-23",
-  "total_new_jobs": 18,
-  "total_stores": 16,
+  "date": "2026-12-24",
+  "total_new_jobs": 14,
+  "total_stores": 14,
   "stores": {
-    "alton-south": {
+    "birmingham-west-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16996",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-alton-south-jid-16996",
+          "id": "17022",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-birmingham-west-midlands-jid-17022",
           "email_type": "standard"
         }
       ]
     },
-    "banstead-south-east": {
+    "cambridge-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16991",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-banstead-south-east-jid-16991",
+          "id": "17007",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-cambridge-east-england-jid-17007",
           "email_type": "standard"
         }
       ]
     },
-    "bognor-regis-south-east": {
+    "chorley-north-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16995",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-bognor-regis-south-east-jid-16995",
+          "id": "17008",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-chorley-north-west-jid-17008",
           "email_type": "standard"
         }
       ]
     },
-    "chatham-south-east": {
+    "grantham-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16983",
-          "title": "Part-Time Scheduler/Administrator",
-          "url": "https://join.specsavers.com/uk/job/part-time-scheduler-administrator-in-chatham-south-east-jid-16983",
+          "id": "17016",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-grantham-east-midlands-jid-17016",
           "email_type": "standard"
         }
       ]
     },
-    "cranleigh-south-east": {
+    "hammersmith-greater-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16997",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-cranleigh-south-east-jid-16997",
+          "id": "17006",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-hammersmith-greater-london-jid-17006",
           "email_type": "standard"
         }
       ]
     },
-    "dartford-south-east": {
+    "long-sutton-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16994",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-dartford-south-east-jid-16994",
+          "id": "17019",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-long-sutton-east-midlands-jid-17019",
           "email_type": "standard"
         }
       ]
     },
-    "dorking-south-east": {
+    "louth-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16999",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-dorking-south-east-jid-16999",
+          "id": "17014",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-louth-east-midlands-jid-17014",
           "email_type": "standard"
         }
       ]
     },
-    "farnborough-south": {
-      "job_count": 3,
+    "mablethorpe-east-midlands": {
+      "job_count": 1,
       "jobs": [
         {
-          "id": "16989",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-farnborough-south-jid-16989",
-          "email_type": "standard"
-        },
-        {
-          "id": "16981",
-          "title": "Part-Time Optometrist",
-          "url": "https://join.specsavers.com/uk/job/part-time-optometrist-in-farnborough-south-jid-16981",
-          "email_type": "standard"
-        },
-        {
-          "id": "16980",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-farnborough-south-jid-16980",
+          "id": "17015",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-mablethorpe-east-midlands-jid-17015",
           "email_type": "standard"
         }
       ]
     },
-    "gravesend-south-east": {
+    "melton-mowbray-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16990",
-          "title": "Contact Lens Optician",
-          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-gravesend-south-east-jid-16990",
+          "id": "17013",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-melton-mowbray-east-midlands-jid-17013",
           "email_type": "standard"
         }
       ]
     },
-    "guildford-south-east": {
+    "oundle-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16998",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-guildford-south-east-jid-16998",
+          "id": "17021",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-oundle-east-midlands-jid-17021",
           "email_type": "standard"
         }
       ]
     },
-    "hereford-west-midlands": {
+    "peterborough-east-of-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16985",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-hereford-west-midlands-jid-16985",
+          "id": "17012",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-peterborough-east-of-england-jid-17012",
           "email_type": "standard"
         }
       ]
     },
-    "herefordshire-west-midlands": {
+    "skegness-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16986",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-herefordshire-west-midlands-jid-16986",
+          "id": "17020",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-skegness-east-midlands-jid-17020",
           "email_type": "standard"
         }
       ]
     },
-    "leominster-west-midlands": {
+    "sleaford-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16987",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-leominster-west-midlands-jid-16987",
+          "id": "17017",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-sleaford-east-midlands-jid-17017",
           "email_type": "standard"
         }
       ]
     },
-    "monmouth-wales": {
+    "spalding-east-midlands": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "16988",
-          "title": "Home Visits Optometrist",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optometrist-in-monmouth-wales-jid-16988",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "oxted-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16993",
-          "title": "Dispensing Optician",
-          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-oxted-south-east-jid-16993",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "sevenoaks-south-east": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "16992",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-sevenoaks-south-east-jid-16992",
+          "id": "17018",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-spalding-east-midlands-jid-17018",
           "email_type": "standard"
         }
       ]
