@@ -1,6 +1,29 @@
 {
-  "date": "2026-12-29",
-  "total_new_jobs": 0,
-  "total_stores": 0,
-  "stores": {}
+  "date": "2026-12-30",
+  "total_new_jobs": 2,
+  "total_stores": 2,
+  "stores": {
+    "bradford-north-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17045",
+          "title": "Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/hearing-aid-dispenser-in-bradford-north-east-jid-17045",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hounslow-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17046",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-hounslow-greater-london-jid-17046",
+          "email_type": "standard"
+        }
+      ]
+    }
+  }
 }
