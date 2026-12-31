@@ -1,26 +1,109 @@
 {
-  "date": "2026-12-30",
-  "total_new_jobs": 2,
-  "total_stores": 2,
+  "date": "2026-12-31",
+  "total_new_jobs": 10,
+  "total_stores": 9,
   "stores": {
-    "bradford-north-east": {
+    "chingford-greater-london": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17045",
-          "title": "Hearing Aid Dispenser",
-          "url": "https://join.specsavers.com/uk/job/hearing-aid-dispenser-in-bradford-north-east-jid-17045",
+          "id": "17063",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-chingford-greater-london-jid-17063",
           "email_type": "standard"
         }
       ]
     },
-    "hounslow-greater-london": {
+    "dunbar-scotland": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17046",
-          "title": "Optometrist",
-          "url": "https://join.specsavers.com/uk/job/optometrist-in-hounslow-greater-london-jid-17046",
+          "id": "17065",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-dunbar-scotland-jid-17065",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "edinburgh-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17066",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-edinburgh-scotland-jid-17066",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "fulham-greater-london": {
+      "job_count": 2,
+      "jobs": [
+        {
+          "id": "17060",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-fulham-greater-london-jid-17060",
+          "email_type": "standard"
+        },
+        {
+          "id": "17059",
+          "title": "Store Manager",
+          "url": "https://join.specsavers.com/uk/job/store-manager-in-fulham-greater-london-jid-17059",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "golders-green-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17058",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-golders-green-greater-london-jid-17058",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "greenford-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17061",
+          "title": "Store Manager",
+          "url": "https://join.specsavers.com/uk/job/store-manager-in-greenford-greater-london-jid-17061",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "islington-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17056",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-islington-greater-london-jid-17056",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "livingston-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17067",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-livingston-scotland-jid-17067",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "shepherds-bush-greater-london": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17057",
+          "title": "Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-shepherds-bush-greater-london-jid-17057",
           "email_type": "standard"
         }
       ]
