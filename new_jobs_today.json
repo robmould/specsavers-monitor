@@ -1,109 +1,224 @@
 {
-  "date": "2026-12-31",
-  "total_new_jobs": 10,
-  "total_stores": 9,
+  "date": "2027-01-01",
+  "total_new_jobs": 20,
+  "total_stores": 20,
   "stores": {
-    "chingford-greater-london": {
+    "bar-hill-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17063",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-chingford-greater-london-jid-17063",
+          "id": "17087",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-bar-hill-east-england-jid-17087",
           "email_type": "standard"
         }
       ]
     },
-    "dunbar-scotland": {
+    "bootle-north-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17065",
+          "id": "17076",
           "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-dunbar-scotland-jid-17065",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-bootle-north-west-jid-17076",
           "email_type": "standard"
         }
       ]
     },
-    "edinburgh-scotland": {
+    "chelmsford-east-england": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17066",
+          "id": "17084",
+          "title": "Contact Lens Optician",
+          "url": "https://join.specsavers.com/uk/job/contact-lens-optician-in-chelmsford-east-england-jid-17084",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "coventry-west-midlands": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17086",
+          "title": "Administrator/Scheduler",
+          "url": "https://join.specsavers.com/uk/job/administrator-scheduler-in-coventry-west-midlands-jid-17086",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "delamere-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17071",
           "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-edinburgh-scotland-jid-17066",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-delamere-north-west-jid-17071",
           "email_type": "standard"
         }
       ]
     },
-    "fulham-greater-london": {
-      "job_count": 2,
-      "jobs": [
-        {
-          "id": "17060",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-fulham-greater-london-jid-17060",
-          "email_type": "standard"
-        },
-        {
-          "id": "17059",
-          "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-fulham-greater-london-jid-17059",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "golders-green-greater-london": {
+    "ellesmere-port-north-west": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17058",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-golders-green-greater-london-jid-17058",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "greenford-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "17061",
-          "title": "Store Manager",
-          "url": "https://join.specsavers.com/uk/job/store-manager-in-greenford-greater-london-jid-17061",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "islington-greater-london": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "17056",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-islington-greater-london-jid-17056",
-          "email_type": "standard"
-        }
-      ]
-    },
-    "livingston-scotland": {
-      "job_count": 1,
-      "jobs": [
-        {
-          "id": "17067",
+          "id": "17070",
           "title": "Home Visits Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-livingston-scotland-jid-17067",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-ellesmere-port-north-west-jid-17070",
           "email_type": "standard"
         }
       ]
     },
-    "shepherds-bush-greater-london": {
+    "girlington-north-east": {
       "job_count": 1,
       "jobs": [
         {
-          "id": "17057",
-          "title": "Optical Assistant",
-          "url": "https://join.specsavers.com/uk/job/optical-assistant-in-shepherds-bush-greater-london-jid-17057",
+          "id": "17079",
+          "title": "Administrator",
+          "url": "https://join.specsavers.com/uk/job/administrator-in-girlington-north-east-jid-17079",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "glasgow-scotland": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17080",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-glasgow-scotland-jid-17080",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "heswall-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17074",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-heswall-north-west-jid-17074",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "hoddesdon-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17091",
+          "title": "Supervisor",
+          "url": "https://join.specsavers.com/uk/job/supervisor-in-hoddesdon-east-england-jid-17091",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "huyton-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17077",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-huyton-north-west-jid-17077",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "liverpool-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17075",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-liverpool-north-west-jid-17075",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "lowestoft-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17088",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-lowestoft-east-england-jid-17088",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "newport-pagnell-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17085",
+          "title": "Dispensing Optician",
+          "url": "https://join.specsavers.com/uk/job/dispensing-optician-in-newport-pagnell-east-england-jid-17085",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "northwich-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17072",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-northwich-north-west-jid-17072",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "redhill-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17081",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-redhill-south-east-jid-17081",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "sevenoaks-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17082",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-sevenoaks-south-east-jid-17082",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "st-ives-east-england": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17089",
+          "title": "Optometrist",
+          "url": "https://join.specsavers.com/uk/job/optometrist-in-st-ives-east-england-jid-17089",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "tenterden-south-east": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17083",
+          "title": "Audiologist/Hearing Aid Dispenser",
+          "url": "https://join.specsavers.com/uk/job/audiologist-hearing-aid-dispenser-in-tenterden-south-east-jid-17083",
+          "email_type": "standard"
+        }
+      ]
+    },
+    "warrington-north-west": {
+      "job_count": 1,
+      "jobs": [
+        {
+          "id": "17073",
+          "title": "Home Visits Optical Assistant",
+          "url": "https://join.specsavers.com/uk/job/home-visits-optical-assistant-in-warrington-north-west-jid-17073",
           "email_type": "standard"
         }
       ]
